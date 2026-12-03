@@ -2,7 +2,7 @@
   "platform": "leetcode",
   "handle": "kraditya23",
   "profileUrl": "https://leetcode.com/u/kraditya23/",
-  "fetchedAt": "2026-11-26T11:08:24.917Z",
+  "fetchedAt": "2026-12-03T00:43:39.461Z",
   "sources": [
     "https://leetcode.com/graphql"
   ],
@@ -247,11 +247,11 @@
     "byDifficulty": [
       {
         "label": "Easy",
-        "count": 153
+        "count": 152
       },
       {
         "label": "Medium",
-        "count": 256
+        "count": 257
       },
       {
         "label": "Hard",
