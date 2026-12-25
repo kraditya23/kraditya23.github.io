@@ -2,7 +2,7 @@
   "platform": "leetcode",
   "handle": "kraditya23",
   "profileUrl": "https://leetcode.com/u/kraditya23/",
-  "fetchedAt": "2026-12-19T08:10:14.856Z",
+  "fetchedAt": "2026-12-25T09:13:48.153Z",
   "sources": [
     "https://leetcode.com/graphql"
   ],
@@ -10,9 +10,9 @@
     "current": 1861.693,
     "max": 1861.693,
     "title": "Knight",
-    "globalRank": 53490,
-    "participants": 896435,
-    "topPercent": 6.11
+    "globalRank": 53758,
+    "participants": 897632,
+    "topPercent": 6.13
   },
   "contests": [
     {
