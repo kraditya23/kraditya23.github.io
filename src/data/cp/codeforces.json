@@ -2,7 +2,7 @@
   "platform": "codeforces",
   "handle": "kraditya23",
   "profileUrl": "https://codeforces.com/profile/kraditya23",
-  "fetchedAt": "2026-11-23T10:55:50.215Z",
+  "fetchedAt": "2027-01-01T09:56:24.038Z",
   "sources": [
     "https://codeforces.com/api/user.info?handles=kraditya23",
     "https://codeforces.com/api/user.rating?handle=kraditya23",
@@ -203,11 +203,11 @@
       },
       {
         "label": "1100",
-        "count": 8
+        "count": 7
       },
       {
         "label": "1200",
-        "count": 5
+        "count": 6
       },
       {
         "label": "1300",
@@ -219,11 +219,11 @@
       },
       {
         "label": "1500",
-        "count": 4
+        "count": 3
       },
       {
         "label": "1600",
-        "count": 1
+        "count": 2
       },
       {
         "label": "1700",
